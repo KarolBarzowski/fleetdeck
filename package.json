@@ -1,0 +1,10 @@
+{
+  "name": "fleetdeck",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "f": "cd frontend && npm run dev",
+    "b": "cd backend && npm run dev"
+  }
+}
